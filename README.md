@@ -1,0 +1,2 @@
+# Alphacoin
+Alphacoin
